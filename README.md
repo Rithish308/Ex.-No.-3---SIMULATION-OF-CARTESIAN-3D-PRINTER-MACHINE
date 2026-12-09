@@ -1,5 +1,5 @@
 # Ex. No.  - SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE
-### DATE: 
+### DATE: 05/12/2026
 
 ## AIM:
 ### To simulate the construction of cartesian 3D printer and to get in-depth knowledge of mechatronics of cartesian 3D printers.
@@ -11,57 +11,42 @@
 
 ## PROCEDURE:
 ### For X-Axis Assembly
-###   1.	Select X-Axis Assembly from the visible list.
-###   2.	All the parts related to X-Axis will be shown on the screen.
-###   3.	Select the parts in sequence in which they are shown.
-###   4.	When the first part is selected then it will open in the blank space in the left side of the screen.
-###   5.	Further, when the correct part will be selected then it will get assembled with the previously selected part/parts.
-###   6.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
+### 1. Select X-Axis Assembly from the displayed list.
+### 2. All the components required for X-Axis assembly will appear on the screen.
+### 3. Select the components in the correct order. Each selected component will be automatically assembled with the previous components.
+### 4. If an incorrect sequence is followed, a pop-up message will appear displaying the name of the correct component to be selected.
+<img width="767" height="730" alt="Screenshot 2026-12-09 152804" src="https://github.com/user-attachments/assets/19e4a6c8-a823-4400-b927-c872ffa7d2c2" />
 
-## For Y-Axis Assembly
-###   1.	Select Y-Axis Assembly from the visible list.
-###   2.	All the parts related to Y-Axis will be shown on the screen.
-###   3.	Select the parts in sequence in which they are shown.
-###   4.	When the first part is selected then it will open in the blank space in the left side of the screen.
-###   5.	Further, when the correct part will be selected then it will get assembled with the previously selected part/parts.
-###   6.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
+### For Y-Axis Assembly
+### 1. Select Y-Axis Assembly from the displayed list.
+### 2. All the components required for Y-Axis assembly will appear on the screen.
+### 3. Select the components in the correct order. Each selected component will be automatically assembled with the previously selected components.
+### 4. If an incorrect sequence is followed, a pop-up message will appear displaying the name of the correct component to be selected.
+<img width="912" height="1162" alt="image" src="https://github.com/user-attachments/assets/cea11ef0-5328-44cf-97e0-28c127537211" />
 
-## For Z-Axis Assembly
-###   1.	Select Z-Axis Assembly from the visible list.
-###   2.	All the parts related to Z-Axis will be shown on the screen.
-###   3.	Select the parts in sequence in which they are shown.
-###   4.	When the first part is selected then it will open in the blank space in the left side of the screen.
-###   5.	Further, when the correct part will be selected then it will get assembled with the previously selected part/parts.
-###   6.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
+### For Z-Axis Assembly
+### 1. Select Z-Axis Assembly from the displayed list.
+### 2. All the components required for Z-Axis assembly will appear on the screen.
+### 3. Select the components in the correct order. Each selected component will automatically assemble with the previously selected components.
+### 4. If an incorrect sequence is followed, a pop-up message will appear displaying the name of the correct component to be selected.
+### For Complete-Axis Assembly
+### 1. Select Complete-Axis Assembly from the displayed list.
+### 2. All the components required for the complete-axis assembly will appear on the screen.
+### 3. Select the components in the correct order. Each selected component will automatically assemble with the previously selected components.
+### 4. If an incorrect sequence is followed, a pop-up message will appear displaying the name of the correct component to be selected.
+<img width="512" height="465" alt="image" src="https://github.com/user-attachments/assets/5f923475-615a-4ced-b717-a75e3b151d55" />
 
-## For Complete-Axis Assembly
-###   1.	Select Complete-Axis Assembly from the visible list.
-###   2.	All the parts related to Complete-Axis will be shown on the screen.
-###   3.	Select the parts in sequence in which they are shown.
-###   4.	When the first part is selected then it will open in the blank space in the left side of the screen.
-###   5.	Further, when the correct part will be selected then it will get assembled with the previously selected part/parts.
-###   6.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
-
-## Playing with Axes
-###   1.	Move the x-axis slider or enter the value (within the given range) in the given text box and press/select ENTER. Now observe the movement of the x-axis assembly.
-###   2.	Move the y-axis slider or enter the value (within the given range) in the given text box and press/select ENTER. Now observe the movement of the y-axis assembly.
-###   3.	Move the z-axis slider or enter the value (within the given range) in the given text box and press/select ENTER. Now observe the movement of the z-axis assembly.
-
-## OUTPUT
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/3b394ffa-4aea-4e56-a12b-eccab47afee5)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/cf47ce68-c7b4-4cbc-b57f-ccd68b7bcbb7)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/803397cb-5685-4bc2-82c2-6b1d1e3a2eec)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/45ac4da8-f236-4e23-b0ce-a77aac6ac8b0)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/e00b82b4-9aff-400f-9c57-288254dc3cd2)
+### Playing with Axes
+### 1. Adjust the X-axis slider or enter a value within the specified range in the text box, then press ENTER to observe the movement of the X-axis assembly.
+### 2. Adjust the Y-axis slider or enter a value within the specified range in the text box, then press ENTER to observe the movement of the Y-axis assembly.
+### 3. Adjust the Z-axis slider or enter a value within the specified range in the text box, then press ENTER to observe the movement of the Z-axis assembly.
+<img width="1064" height="1478" alt="image" src="https://github.com/user-attachments/assets/2cac2aa4-c3f6-46f6-9faf-95b209870348" />
 
 ## Output:
+<img width="1396" height="886" alt="image" src="https://github.com/user-attachments/assets/caca3586-d7b9-4863-a967-4e32e1cb8bb8" />
 
-### Name: 
-### Register Number:
+### Name:N.Rithish
+### Register Number:26010315
 
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.
